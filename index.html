@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avoy Mohajan, data engineer</title>
+  <meta name="description" content="Avoy Mohajan builds batch and streaming data pipelines with Python, SQL, PySpark, Kafka and Airflow, and keeps them running in production.">
+  <meta property="og:title" content="Avoy Mohajan, data engineer">
+  <meta property="og:description" content="Batch and streaming data pipelines, built and kept running in production.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#2b1026">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/hepta-slab.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top wrap">
+    <nav aria-label="Main">
+      <a href="#pipeline">Pipeline</a>
+      <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <h1>Avoy Mohajan</h1>
+      <div class="intro">
+        <p class="lead">I’m a data engineer. I build batch and streaming pipelines, and I know what it takes to keep them running once people depend on them.</p>
+        <div>
+          <p>My experience runs from supporting 400+ critical applications in banking and media to building cloud pipelines on GCP. I’m in Lansdale, Pennsylvania, and open to relocation.</p>
+          <p class="actions">
+            <a class="button" href="mailto:avoy.mohajan@icloud.com">Email me</a>
+            <a href="https://www.linkedin.com/in/avoymohajan/">LinkedIn</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pipeline wrap" id="pipeline" aria-labelledby="pipeline-title">
+      <div class="pipeline-head">
+        <div>
+          <h2 id="pipeline-title">A GCP pipeline, start to finish</h2>
+          <p>A university project that takes in batch files and live events, cleans both, and loads them into BigQuery. Select a step to see what it does, or run it.</p>
+        </div>
+        <button class="button" id="run" type="button">Run pipeline</button>
+      </div>
+
+      <div class="dag" id="dag">
+        <svg class="edges" id="edges" aria-hidden="true"></svg>
+        <button type="button" class="node composer" data-id="composer"><b>Cloud Composer</b><span>Runs every step below in order</span></button>
+        <button type="button" class="node" data-id="storage"><b>Cloud Storage</b><span>Batch files</span><i></i></button>
+        <button type="button" class="node" data-id="pubsub"><b>Pub/Sub</b><span>Live events</span><i></i></button>
+        <button type="button" class="node" data-id="dataproc"><b>Dataproc</b><span>PySpark jobs</span><i></i></button>
+        <button type="button" class="node" data-id="dataflow"><b>Dataflow</b><span>Stream processing</span><i></i></button>
+        <button type="button" class="node" data-id="checks"><b>Quality checks</b><span>Automated validation</span><i></i></button>
+        <button type="button" class="node" data-id="bigquery"><b>BigQuery</b><span>Tables for analysis</span><i></i></button>
+      </div>
+
+      <div class="readout">
+        <p id="detail" aria-live="polite"></p>
+        <p id="status" role="status">This is a simplified replay of the design. It doesn’t process live data.</p>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="experience-head"><h2 id="experience-title">Experience</h2><button class="button" id="toggle-all" type="button">Open all roles</button></div>
+
+        <details class="job" id="uplink" open>
+          <summary>
+          <div class="when"><p>June 2026 to present</p><p>Dover, DE</p></div>
+          <div class="role">
+            <h3>Data Engineer, Uplink Works</h3>
+            <p class="gist">Ten business-critical services on 400 servers, kept at 99.78% uptime.</p>
+          </div>
+          </summary>
+          <ul>
+              <li>Automated 15 recurring fixes in Python, SQL, Bash and PowerShell, saving about 4 hours of manual work a week.</li>
+              <li>Support API integrations, database connections, cloud deployments and Git-based CI/CD.</li>
+              <li>Trace data-access failures across upstream and downstream systems using monitoring, logs and root cause analysis.</li>
+              <li>Work with engineering teams on modernization, data security, performance and technical documentation.</li>
+          </ul>
+        </details>
+
+        <details class="job" id="ipserlabs">
+          <summary>
+          <div class="when"><p>Nov 2025 to June 2026</p><p>Fort Worth, TX</p></div>
+          <div class="role">
+            <h3>Data Engineer Intern, IpserLabs</h3>
+            <p class="gist">Issues found about 30% faster and resolved 35% faster.</p>
+          </div>
+          </summary>
+          <ul>
+              <li>Added automated API tests, data validation, monitoring and deployment checks to the CI/CD process.</li>
+              <li>Built Python automation, REST API integrations and Java features for AI agents.</li>
+              <li>Investigated integration failures and mismatched API responses, cutting manual effort by 40%.</li>
+              <li>Supported Docker and Kubernetes workloads on Linux and AWS.</li>
+          </ul>
+        </details>
+
+        <details class="job" id="osu">
+          <summary>
+          <div class="when"><p>Jan 2024 to May 2025</p><p>Stillwater, OK</p></div>
+          <div class="role">
+            <h3>Graduate Research Assistant, Oklahoma State University</h3>
+            <p class="gist">Research that led to a <span class="keep">first-author</span>, peer-reviewed paper.</p>
+          </div>
+          </summary>
+          <ul>
+              <li>Designed and built a blockchain-based access-control framework for distributed systems.</li>
+              <li>Used Python, SQL and Java to collect, transform, validate and benchmark experimental data.</li>
+              <li>Measured latency, computational overhead and data integrity in reproducible experiments.</li>
+              <li>Kept the research data and results organized through to publication in <cite>Electronics</cite> (2025).</li>
+          </ul>
+        </details>
+
+        <details class="job" id="tcs">
+          <summary>
+          <div class="when"><p>Nov 2020 to Aug 2023</p><p>Kolkata, India</p></div>
+          <div class="role">
+            <h3>Data Engineer, Tata Consultancy Services</h3>
+            <p class="gist">400+ business-critical applications at 99.9%+ availability, for clients including TD Bank and the Los Angeles Times.</p>
+          </div>
+          </summary>
+          <ul>
+              <li>Automated recurring workflows, validation checks and reports, reducing manual effort by <span class="keep">35–40%</span>.</li>
+              <li>Investigated processing failures and data discrepancies across Oracle, SQL Server and REST APIs.</li>
+              <li>Took part in moving 400+ virtual machines from VMware to Microsoft Azure.</li>
+              <li>Helped remediate 65,000+ critical and high vulnerabilities in regulated environments.</li>
+              <li>Supported scheduled jobs, batch workflows and database validation so data arrived on time and accurate.</li>
+              <li>Kept systems compliant through access management and change management.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="research" id="research" aria-labelledby="research-title">
+      <div class="wrap split">
+        <h2 id="research-title">Published research</h2>
+        <div>
+          <h3><a href="https://doi.org/10.3390/electronics14061095">Embedding Security Awareness into a Blockchain-Based Dynamic Access Control Framework for the Zero Trust Model in Distributed Systems</a></h3>
+          <p>Mohajan, A., &amp; Jahan, S. (2025). <cite>Electronics</cite>, 14(6), 1095.</p>
+          <p>The framework uses trust and risk metrics to decide who gets access to a distributed system, and adjusts those decisions as conditions change.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills wrap" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <p>Select an underlined skill to see where I’ve used it.</p>
+      <div class="skills-grid">
+        <div class="used" id="used" aria-live="polite"></div>
+        <dl>
+          <div><dt>Languages</dt><dd><button type="button" class="skill" aria-pressed="false">Python</button> <button type="button" class="skill" aria-pressed="false">SQL</button> <button type="button" class="skill" aria-pressed="false">PySpark</button> <button type="button" class="skill" aria-pressed="false">Java</button> <button type="button" class="skill" aria-pressed="false">Bash</button> <button type="button" class="skill" aria-pressed="false">PowerShell</button></dd></div>
+          <div><dt>Pipelines</dt><dd><button type="button" class="skill" aria-pressed="false">ETL/ELT</button> <button type="button" class="skill" aria-pressed="false">Batch processing</button> <button type="button" class="skill" aria-pressed="false">Stream processing</button> <span>CDC</span> <button type="button" class="skill" aria-pressed="false">Apache Airflow</button> <button type="button" class="skill" aria-pressed="false">Cloud Composer</button> <button type="button" class="skill" aria-pressed="false">REST APIs</button></dd></div>
+          <div><dt>Big data</dt><dd><span>Apache Spark</span> <span>Apache Kafka</span> <span>Hadoop</span> <span>Databricks</span></dd></div>
+          <div><dt>Cloud</dt><dd><button type="button" class="skill" aria-pressed="false">BigQuery</button> <button type="button" class="skill" aria-pressed="false">Dataflow</button> <button type="button" class="skill" aria-pressed="false">Dataproc</button> <button type="button" class="skill" aria-pressed="false">Pub/Sub</button> <span>GKE</span> <button type="button" class="skill" aria-pressed="false">AWS</button> <button type="button" class="skill" aria-pressed="false">Microsoft Azure</button></dd></div>
+          <div><dt>Databases</dt><dd><button type="button" class="skill" aria-pressed="false">Oracle</button> <button type="button" class="skill" aria-pressed="false">SQL Server</button> <span>PostgreSQL</span> <span>MySQL</span> <span>MongoDB</span> <span>Redis</span> <button type="button" class="skill" aria-pressed="false">Data modeling</button></dd></div>
+          <div><dt>Data quality</dt><dd><button type="button" class="skill" aria-pressed="false">Validation</button> <button type="button" class="skill" aria-pressed="false">Root cause analysis</button> <span>Profiling</span> <span>Reconciliation</span> <span>Lineage</span> <span>Role-based access</span></dd></div>
+          <div><dt>DevOps</dt><dd><button type="button" class="skill" aria-pressed="false">Docker</button> <button type="button" class="skill" aria-pressed="false">Kubernetes</button> <button type="button" class="skill" aria-pressed="false">CI/CD</button> <span>Terraform</span> <span>Ansible</span> <span>Jenkins</span> <span>GitHub Actions</span></dd></div>
+          <div><dt>Monitoring</dt><dd><span>Splunk</span> <span>Grafana</span> <span>Prometheus</span> <span>Dynatrace</span></dd></div>
+          <div><dt>AI</dt><dd><button type="button" class="skill" aria-pressed="false">AI agents</button> <span>LLMs</span> <span>RAG</span> <span>LangChain</span> <span>Vector search</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="learning wrap" aria-labelledby="learning-title">
+      <h2 id="learning-title">Education and training</h2>
+      <div class="learning-grid">
+        <div>
+          <h3>Master of Science in Computer Science</h3>
+          <p>Oklahoma State University, May 2025</p>
+          <h3>Bachelor of Technology in Information Technology</h3>
+          <p>Future Institute of Engineering and Management, Kolkata, July 2020</p>
+        </div>
+        <div>
+          <h3><a href="https://www.credly.com/badges/aaba19bc-123f-49a4-bb33-92a3e016409a">AWS Academy Cloud Foundations</a></h3>
+          <p>AWS Academy Graduate, April 2025</p>
+          <h3><a href="https://drive.google.com/file/d/145AgncX8LWl8WTBFSfyrKTAckMzROqOU/view">Database Management System</a></h3>
+          <p>NPTEL, Elite rank, April 2019</p>
+          <h3>GCP Professional Data Engineer training</h3>
+          <p>Udemy course</p>
+        </div>
+        <div>
+          <h3 id="insurance" tabindex="-1">Insurance management system</h3>
+          <p>An undergraduate project from May 2020: an ASP.NET and Oracle application for policies, claims and customer data, with validation for reporting.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <h2>Have data that needs to get somewhere reliably?</h2>
+      <p><a href="mailto:avoy.mohajan@icloud.com">avoy.mohajan@icloud.com</a></p>
+      <div class="actions">
+        <button class="button" id="copy" type="button">Copy email</button>
+        <a href="https://www.linkedin.com/in/avoymohajan/">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
