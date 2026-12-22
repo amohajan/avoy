@@ -32,6 +32,8 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 2px;
 
 .hero { padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(3.5rem, 8vw, 6rem); }
 h1 { font-size: clamp(3.1rem, 12.1vw, 10.2rem); font-weight: 800; line-height: .98; letter-spacing: -.065em; margin-left: -.03em; color: var(--apricot); }
+.masthead { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; }
+.photo { flex: none; display: block; width: min(23.5vw, 20rem); height: auto; margin-right: 1rem; box-shadow: 1rem 1rem 0 var(--coral); }
 .intro { display: grid; grid-template-columns: 1.35fr 1fr; gap: 2rem 4rem; margin-top: clamp(1.8rem, 4vw, 3.2rem); }
 .lead { font: 400 clamp(1.3rem, 2.3vw, 1.75rem)/1.45 var(--display); letter-spacing: -.015em; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.4rem; margin-top: 1.5rem; }
@@ -136,6 +138,9 @@ h1 { font-size: clamp(3.1rem, 12.1vw, 10.2rem); font-weight: 800; line-height: .
   h1 { font-size: clamp(3.1rem, 18vw, 7rem); }
   .job ul { margin-left: 0; }
   .job summary { gap: .5rem; }
+  .masthead { flex-direction: column; align-items: start; gap: 1.6rem; }
+  .photo { width: min(62vw, 18rem); box-shadow: .75rem .75rem 0 var(--coral); }
+  .intro { margin-top: 2.6rem; }
   .pipeline-head { flex-direction: column; align-items: start; }
   .dag { grid-template-columns: 1fr 1fr; gap: 2.6rem 1rem; grid-template-areas: "composer composer" "storage pubsub" "dataproc dataflow" "checks checks" "bigquery bigquery"; }
   .node { min-height: 6.8rem; }
