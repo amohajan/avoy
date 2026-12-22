@@ -40,6 +40,9 @@ h1 { font-size: clamp(3.1rem, 12.1vw, 10.2rem); font-weight: 800; line-height: .
 .button:focus-visible { outline-color: var(--cream); }
 .button[aria-disabled="true"] { background: var(--plum-lift); color: var(--cream); cursor: default; }
 
+.button.second { background: none; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.button.second:hover { background: var(--cream); color: var(--plum); }
+
 .pipeline { padding-bottom: clamp(4rem, 9vw, 7rem); }
 .pipeline-head { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem 3rem; margin-bottom: 2.2rem; }
 .pipeline-head p { max-width: 60ch; margin-top: .8rem; }
@@ -114,8 +117,8 @@ h1 { font-size: clamp(3.1rem, 12.1vw, 10.2rem); font-weight: 800; line-height: .
 .contact { background: var(--coral); color: var(--plum); padding-block: clamp(3.5rem, 8vw, 6rem); }
 .contact h2 { max-width: 20ch; font-size: clamp(2.1rem, 5.4vw, 4.4rem); line-height: 1.08; letter-spacing: -.045em; }
 .contact p { margin-top: 1.8rem; font: 500 clamp(1.1rem, 2.4vw, 1.6rem)/1.4 var(--display); overflow-wrap: anywhere; }
-.contact .button { background: var(--plum); color: var(--cream); }
-.contact .button:hover { background: var(--plum-lift); }
+.contact .button:not(.second) { background: var(--plum); color: var(--cream); }
+.contact .button:not(.second):hover { background: var(--plum-lift); }
 .contact :focus-visible { outline-color: var(--plum); }
 
 @media (max-width: 860px) {

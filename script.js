@@ -109,7 +109,7 @@ const places = {
   pipeline: "GCP pipeline project", insurance: "Insurance management system"
 };
 const evidence = {
-  "Python": { uplink: "Validation, reporting and recurring workflows", ipserlabs: "Automation for data exchange", osu: "Collecting and analyzing experiment data", tcs: "Automation and failure investigation" },
+  "Python": { uplink: "Validation, reporting and recurring workflows", ipserlabs: "Automation for data exchange", osu: "Collecting and analyzing experiment data", tcs: "Automating workflows and diagnosing failures" },
   "SQL": { uplink: "Validation and reporting", osu: "Transforming and validating data", tcs: "Tracing data discrepancies", insurance: "Queries for policies and claims" },
   "PySpark": { pipeline: "Batch jobs on Dataproc" },
   "Java": { ipserlabs: "Features for AI agents", osu: "Experiments and benchmarking" },
@@ -120,20 +120,21 @@ const evidence = {
   "Stream processing": { pipeline: "Pub/Sub and Dataflow" },
   "Apache Airflow": { pipeline: "DAGs in Cloud Composer" },
   "Cloud Composer": { pipeline: "Orchestrating every step" },
-  "REST APIs": { uplink: "Supporting API integrations", ipserlabs: "Building integrations and automated tests", tcs: "Investigating processing failures" },
+  "REST APIs": { uplink: "Keeping data reliable across integrations", ipserlabs: "Building integrations and automated tests", tcs: "Diagnosing processing failures" },
   "BigQuery": { pipeline: "Partitioning, clustering and merges" },
   "Dataflow": { pipeline: "Processing data for BigQuery" },
   "Dataproc": { pipeline: "Running PySpark" },
   "Pub/Sub": { pipeline: "Taking in events" },
-  "AWS": { ipserlabs: "Supporting container workloads" },
-  "Microsoft Azure": { tcs: "Moving 400+ virtual machines from VMware" },
-  "Oracle": { tcs: "Investigating data discrepancies", insurance: "The application’s database" },
-  "SQL Server": { tcs: "Investigating data discrepancies" },
+  "Cloud Storage": { pipeline: "Holding batch files" },
+  "AWS": { ipserlabs: "Reliable deployments for containerized workloads" },
+  "Microsoft Azure": { tcs: "Migrating 400+ virtual machines from VMware" },
+  "Oracle": { tcs: "Diagnosing data discrepancies", insurance: "The application’s database" },
+  "SQL Server": { tcs: "Diagnosing data discrepancies" },
   "Data modeling": { insurance: "Relational model for policies, claims and customers" },
   "Validation": { uplink: "Automated data validation", ipserlabs: "Checks in the CI/CD process", osu: "Validating experiment data", tcs: "Database and workflow checks", pipeline: "Automated quality checks" },
   "Root cause analysis": { uplink: "Tracing data-access failures" },
-  "Docker": { ipserlabs: "Supporting container workloads" },
-  "Kubernetes": { ipserlabs: "Supporting container workloads" },
+  "Docker": { ipserlabs: "Reliable deployments for containerized workloads" },
+  "Kubernetes": { ipserlabs: "Reliable deployments for containerized workloads" },
   "CI/CD": { uplink: "Git-based workflows", ipserlabs: "Automated tests and deployment checks", tcs: "Deployments during modernization" },
   "AI agents": { ipserlabs: "Java-based agent features" }
 };
